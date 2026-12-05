@@ -112,6 +112,7 @@ Libraries, middleware, and configuration tools for serving AI-crawler-optimized 
 - [Discovered Labs: AI Assist Widget](https://discoveredlabs.com/tools/ai-assist-widget) - Free tool: single script tag (<5KB minified, zero dependencies, CSS scoped with unique IDs) that adds floating buttons opening ChatGPT, Claude, Perplexity, Grok, or Gemini in a new tab with the current page URL pre-filled; configurable engine selection, position, colors, labels, and default prompt.
 
 ---
+- [ai-visibility-benchmark-2026](https://github.com/citedpulse/ai-visibility-benchmark-2026) - Zero-dependency Node/Bun CLI and open MIT dataset auditing 12 AI search vs training bots in robots.txt, non-JS SSR readability, JSON-LD syntax validity, and /llms.txt spec hygiene (false-200 HTML detection, H1/blockquote/link structure, token estimate) plus a 10-brand December 2026 SaaS benchmark.
 
 ## Content Audit and Optimization
 
