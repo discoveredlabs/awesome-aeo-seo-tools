@@ -169,6 +169,7 @@ Tools for statistically valid AEO measurement: sample size planning, variance ac
 
 - [awesome-aeo-seo](https://github.com/discoveredlabs/awesome-aeo-seo) - Research papers, architecture references, and measurement methodology for AEO and GEO.
 - [awesome-aeo-seo-agents](https://github.com/discoveredlabs/awesome-aeo-seo-agents) - Agent frameworks, MCP servers, and agentic workflow packages for AI search optimization.
+- [open-source-seo-tools](https://github.com/realtimegb/open-source-seo-tools) - 102 maintained open-source SEO, AEO and MCP tools, refreshed daily from GitHub (stale and archived repos dropped), with a searchable directory at search.tools.
 
 ---
 
