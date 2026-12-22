@@ -74,6 +74,7 @@ Multi-signal audits returning composite scores or prioritized remediation lists 
 - [getcito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) - TypeScript cross-platform AIO/AEO/GEO audit platform targeting ChatGPT, Perplexity, Gemini, and other AI search engines with integrated remediation workflows. (★130)
 - [eGEOagents](https://github.com/mverab/eGEOagents) - Python agentic workflows for structured data optimization, llms.txt generation, content rewriting, and AI citation tracking across ChatGPT, Perplexity, Claude, and Gemini. (★~120)
 - [aeo-audit](https://github.com/AINYC/aeo-audit) - Python AEO audit covering structured data, schema markup, content clarity, and E-E-A-T signals; outputs colored terminal, JSON, or Markdown reports with optional Lighthouse integration and geographic signal analysis.
+- [aeo-audit-lite](https://github.com/JIMyungSik/aeo-audit-lite) - Zero-dependency Python 3.9+ CLI auditing 13 technical SEO and AEO signals, including an RFC 9309 longest-match `robots.txt` AI-crawler parser (`GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`), SPA HTTP 200 HTML-fallback detection for `llms.txt`, and JSON-LD `@graph` validation; outputs terminal summaries, JSON, or one-page Markdown checklists; MIT. (Python, ★0)
 - [agentimization](https://github.com/antlio/agentimization) - TypeScript CLI that produces a structured GEO/AEO readiness report with per-signal breakdowns scoring how easily ChatGPT, Perplexity, and Gemini can find, understand, and cite a site.
 
 ---
