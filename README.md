@@ -149,6 +149,7 @@ Pre-built skill sets for AI coding assistants (Claude Code, Cursor, Codex) expos
 - [codex-seo](https://github.com/AgriciDaniel/codex-seo) - Python Codex-first suite with 26 end-to-end workflows and 24 TOML agents covering technical audits, content optimization, reporting, and AEO/GEO checks; designed for autonomous operation in Codex and Claude Code environments. (★322)
 - [recomby-geo](https://github.com/ViryaZheng/recomby-geo) - Python GEO-specific skill package combined with curated agent configuration lists; multi-platform support. (★522)
 - [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - Python skill suite with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts as evidence collectors producing structured SEO reports and action plans; compatible with Claude Code, Codex, Cursor, Windsurf, and Cline.
+- [website-growth-playbook](https://github.com/FaizanKhanani/website-growth-playbook) - Python set of six agent skills that audit a site for SEO, AI search and launch readiness, then return prioritized fixes linked to official documentation. (★2)
 
 ---
 
