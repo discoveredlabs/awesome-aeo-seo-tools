@@ -156,6 +156,8 @@ Pre-built skill sets for AI coding assistants (Claude Code, Cursor, Codex) expos
 
 Tools for statistically valid AEO measurement: sample size planning, variance accounting, and longitudinal engine tracking.
 
+- [ai-search-visibility-benchmarks-2026](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) - Open-source local healthcare and beauty AI search visibility benchmark dataset (580 CMS NPI dental and med-spa practices plus NYC SoHo beauty queries across ChatGPT and Gemini, archived at Zenodo DOI `10.5281/zenodo.25267294`) with reproducible prompt audit methodology and zero-PHI JSON-LD schema blueprints. CC BY 4.0.
+
 - [stanford-crfm/helm](https://github.com/stanford-crfm/helm) - Stanford CRFM's open evaluation framework covering 100+ scenarios and 50+ metrics with calibrated uncertainty; the statistical infrastructure for building rigorous AEO evaluation pipelines that produce confidence intervals rather than point estimates. Python, Apache 2.0.
 
 - [DAIR.AI Prompt Engineering Guide](https://www.promptingguide.ai) - Elvis Saravia's comprehensive open guide covering prompting techniques, RAG architectures, chain-of-thought, and LLM evaluation; the practical reference for engineers building prompt-driven AEO optimization loops, automated scoring pipelines, and content rewriting workflows.
